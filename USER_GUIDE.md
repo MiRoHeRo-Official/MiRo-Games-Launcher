@@ -1,11 +1,11 @@
-# 📖 MiRo Games Launcher (v1.2.0) — User Guide / دليل الاستخدام العملي
+# 📖 MiRo Games Launcher (v1.2.1) — User Guide / دليل الاستخدام العملي
 
 ---
 
 ## 🇪🇬 دليل الاستخدام العملي (العربية)
 
 ### 1. التشغيل لأول مرة (بدون تثبيت - Portable)
-1. فك ضغط ملف `MiRoGamesLauncher-v1.2.0-win-x64.zip` في أي مجلد على جهازك (مثل `D:\MiRoGamesLauncher`).
+1. فك ضغط ملف `MiRoGamesLauncher-v1.2.1-win-x64.zip` في أي مجلد على جهازك (مثل `D:\MiRoGamesLauncher`).
    > **نصيحة مهمة:** تجنب وضع البرنامج داخل `C:\Program Files` حتى يتمكن من حفظ مكتبتك وإعداداتك بجانبه مباشرة بدون قيود صلاحيات ويندوز.
 2. افتح ملف **`MiRoGamesLauncher.exe`** مباشرة.
 3. في حال ظهور شاشة **Windows SmartScreen** الزرقاء (لأن التطبيق مستقل ومجاني)، اضغط **More info** ثم **Run anyway**.
@@ -52,14 +52,14 @@
 ### 9. حل المشاكل الشائعة (Troubleshooting)
 - **المكتبة لا تحفظ التغييرات:** انقل مجلد اللانشر خارج `C:\Program Files` إلى قرص مثل `D:\`.
 - **حرارة المعالج تظهر `N/A`:** شغّل اللانشر كـ Administrator وتأكد من تثبيت `PawnIO` الاختياري.
-- **الإنترنت والخصوصية:** مكتبتك وتشغيل ألعابك محلي 100% على جهازك بدون أي حسابات؛ الإنترنت يُستخدم فقط لجلب الأغلفة والميتا داتا وفحص التحديثات.
+- **الإنترنت والخصوصية:** إدارة مكتبتك وتشغيل ألعابك محليان على جهازك بدون حسابات إجبارية؛ ويُستخدم الإنترنت لجلب الأغلفة والميتا داتا وفحص التحديثات وبيانات الحسابات/المصادر المتاحة.
 
 ---
 
 ## 🇬🇧 Practical User Guide (English)
 
 ### 1. First-Time Setup (Portable — No Installation)
-1. Extract `MiRoGamesLauncher-v1.2.0-win-x64.zip` to any folder (e.g., `D:\MiRoGamesLauncher`).
+1. Extract `MiRoGamesLauncher-v1.2.1-win-x64.zip` to any folder (e.g., `D:\MiRoGamesLauncher`).
    > **Tip:** Avoid `C:\Program Files` so the launcher can save your library and settings locally without Windows permission restrictions.
 2. Run **`MiRoGamesLauncher.exe`**.
 3. If Windows SmartScreen appears (common for independent freeware), click **More info** → **Run anyway**.
@@ -84,7 +84,7 @@
 ### 6. Game Boost, Compatibility & Extras
 - **Compatibility Check:** Open any game's details page to view automatic hardware compatibility (`Ok` / `Warn` / `Bad`) and pre-launch health checks.
 - **Game Boost:** Temporarily suspends/closes selected background apps and switches power plans during gameplay, automatically restoring everything when you exit.
-- **Views, Themes, Gamepad & Excel:** Switch between 6 view modes (`Grid`, `List`, `Glass 1/2`, `PS4`, `PS5`), `Games Fiction` / `Hardware Fiction` themes (Dark/Light/Glass), EN/AR languages, navigate with any XInput/HID controller, or export your library to a formatted `.xlsx` file.
+- **Views, Themes, Gamepad & Export:** Switch between 6 view modes (`Grid`, `List`, `Glass 1/2`, `PS4`, `PS5`), `Games Fiction` / `Hardware Fiction` themes (Dark/Light/Glass), EN/AR languages, navigate with any XInput/HID controller, or export your library to a formatted `.xlsx` file.
 
 ### 7. Updating Safely
 - Download the latest ZIP release and extract it over your existing folder.
