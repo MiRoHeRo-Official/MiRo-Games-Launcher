@@ -1,6 +1,6 @@
 # 🎮 MiRo Games Launcher
 
-**Lightweight, offline-first PC Games Launcher for Windows** — built by **MiRoHeRo**.
+**Lightweight, local-first PC Games Launcher for Windows** — built by **MiRoHeRo**.
 
 Manage your entire PC game library in one fast, clean, and portable hub. No bloated background services, no forced accounts, and zero telemetry.
 
@@ -10,7 +10,7 @@ Manage your entire PC game library in one fast, clean, and portable hub. No bloa
 
 [![Download Latest Release](https://img.shields.io/github/v/release/MiRoHeRo-Official/MiRo-Games-Launcher?label=Download%20Latest&style=for-the-badge&color=8B5CF6)](https://github.com/MiRoHeRo-Official/MiRo-Games-Launcher/releases/latest)
 
-1. Click **Download Latest** above and download `MiRoGamesLauncher-v1.1.0-win-x64.zip`.
+1. Click **Download Latest** above and download `MiRoGamesLauncher-v1.2.1-win-x64.zip`.
 2. Extract the `.zip` folder anywhere on your PC.
 3. Run **`MiRoGamesLauncher.exe`** — no installation required (Self-Contained, works out of the box on Windows 10/11 64-bit).
 
@@ -19,7 +19,7 @@ Manage your entire PC game library in one fast, clean, and portable hub. No bloa
 ## ✨ Key Features
 
 - **⚡ Automatic Game Scanning:** Detects installed games across your drives and major launchers automatically.
-- **📴 100% Offline-First & Portable:** Low RAM footprint, local SQLite metadata, and zero mandatory logins.
+- **💾 Local-First & Portable:** Low RAM footprint, local SQLite metadata, zero mandatory logins, and artwork/metadata fetched from connected accounts and supported sources when available.
 - **🎨 Signature Themes:** Switch seamlessly between **Games Fiction** (Purple & Cyan) and **Hardware Fiction** (Orange & Ember) with Glassmorphism UI.
 - **🚀 Game Booster & Hardware Monitoring:** Optional one-click boost and real-time hardware stats.
 - **🌐 Bilingual Interface:** Clean Arabic & English support.
@@ -28,8 +28,7 @@ Manage your entire PC game library in one fast, clean, and portable hub. No bloa
 
 ## 💬 Feedback & Bug Reports
 
-Found a bug or have a feature idea? Share it directly using our quick form (no login required):
-👉 **[Submit Feedback / Report a Bug](https://forms.gle/2Z6j4b8pHxRqS6KX7)**
+Found a bug or have a feature idea? Open an issue directly in the repository's **Issues** tab.
 
 ---
 
